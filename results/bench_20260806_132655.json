@@ -1,0 +1,673 @@
+{
+  "timestamp": "2026-08-06T13:26:55.391160",
+  "languages": [
+    "C",
+    "C++",
+    "Rust",
+    "Go",
+    "Python"
+  ],
+  "data": {
+    "C": {
+      "language": "C",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.006
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.003
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.003
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.006
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.078
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.064
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.063
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.093
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.748
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.706
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.717
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.966
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 3.904
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.118
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.148
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 371.151
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 1.425
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 1.677
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 17.457
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 20.236
+        }
+      ]
+    },
+    "C++": {
+      "language": "C++",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.002
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.001
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.001
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.005
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.016
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.011
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.012
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.05
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.18
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.136
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.185
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.48
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 3.753
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.109
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.152
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 381.184
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 1.243
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 1.739
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 18.397
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 20.251
+        }
+      ]
+    },
+    "Rust": {
+      "language": "Rust",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.001
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.001
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.001
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.005
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.009
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.01
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.008
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.047
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.51
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.407
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.457
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.83
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 3.026
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.096
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.182
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 372.217
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 1.254
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 2.287
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 14.947
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 24.747
+        }
+      ]
+    },
+    "Go": {
+      "language": "Go",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.003173828125
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.0029296875
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.002197265625
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.0048828125
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.02783203125
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.02783203125
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.021728515625
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.632080078125
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.713623046875
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.292236328125
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.3193359375
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.48388671875
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 1.719482421875
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.10400390625
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.231201171875
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 1000,
+          "time_ms": 0.207275390625
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 155.960693359375
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 1.198486328125
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 2.580810546875
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 10000,
+          "time_ms": 2.465576171875
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 15.89306640625
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 32.826171875
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 100000,
+          "time_ms": 32.69873046875
+        }
+      ]
+    },
+    "Python": {
+      "language": "Python",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.101
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.076
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.07
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.081
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.957
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.7
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.695
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.729
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 9.993
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 8.761
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 8.993
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 10.073
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 57.789
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 2.037
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 2.18
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 1000,
+          "time_ms": 0.217
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 6403.23
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 24.909
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 28.141
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 10000,
+          "time_ms": 2.441
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 339.912
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 388.002
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 100000,
+          "time_ms": 36.846
+        }
+      ]
+    }
+  }
+}

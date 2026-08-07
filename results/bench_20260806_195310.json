@@ -1,0 +1,905 @@
+{
+  "timestamp": "2026-08-06T19:53:10.401406",
+  "languages": [
+    "C",
+    "C++",
+    "Rust",
+    "Go",
+    "Python"
+  ],
+  "data": {
+    "C": {
+      "language": "C",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.0024,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.002,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.002,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.0045,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 3.1291,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.0796,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.0976,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.0415,
+          "mem_kb": 256,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.0394,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.0399,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.0594,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 303.0265,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 1.0635,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 1.2574,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.4309,
+          "mem_kb": 1536,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.432,
+          "mem_kb": 1408,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.4389,
+          "mem_kb": 1408,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.735,
+          "mem_kb": 1408,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 13.4861,
+          "mem_kb": 640,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 15.9532,
+          "mem_kb": 640,
+          "runs": 5
+        }
+      ],
+      "meta": {
+        "runs": 5,
+        "base_mem_kb": 21528
+      }
+    },
+    "C++": {
+      "language": "C++",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.0015,
+          "mem_kb": 280,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.0017,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.0016,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.0037,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 2.6877,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.0687,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.0937,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.0147,
+          "mem_kb": 256,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.0155,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.0156,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.0365,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 285.7086,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 0.9224,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 1.2405,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.15,
+          "mem_kb": 2304,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.1646,
+          "mem_kb": 1408,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.1623,
+          "mem_kb": 1408,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.3682,
+          "mem_kb": 1408,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 11.5772,
+          "mem_kb": 1408,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 16.3885,
+          "mem_kb": 1408,
+          "runs": 5
+        }
+      ],
+      "meta": {
+        "runs": 5,
+        "base_mem_kb": 21528
+      }
+    },
+    "Rust": {
+      "language": "Rust",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.0006,
+          "mem_kb": 128,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.0005,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.0006,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.0039,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 1.2211,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.0657,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.1224,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.0063,
+          "mem_kb": 128,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.006,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.0059,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.0383,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 108.079,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 0.9264,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 1.9565,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.3427,
+          "mem_kb": 1536,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.2822,
+          "mem_kb": 768,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.3375,
+          "mem_kb": 768,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.7907,
+          "mem_kb": 768,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 11.6294,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 19.6015,
+          "mem_kb": 640,
+          "runs": 5
+        }
+      ],
+      "meta": {
+        "runs": 5,
+        "base_mem_kb": 1716
+      }
+    },
+    "Go": {
+      "language": "Go",
+      "meta": {
+        "base_mem_kb": 3656,
+        "runs": 5
+      },
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.001953125,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.00224609375,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.001708984375,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.0037109375,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 2.354736328125,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.090478515625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 0.288671875,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 1000,
+          "time_ms": 0.203369140625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 0.022607421875,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 0.102685546875,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 0.01708984375,
+          "mem_kb": 128,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 0.03837890625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 292.740478515625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 0.895166015625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 1.92001953125,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 10000,
+          "time_ms": 1.88701171875,
+          "mem_kb": 128,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 0.203076171875,
+          "mem_kb": 1568,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 0.220556640625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 0.190625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 0.3798828125,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 11.199853515625,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 26.931298828125,
+          "mem_kb": 896,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 100000,
+          "time_ms": 24.743310546875,
+          "mem_kb": 1984,
+          "runs": 5
+        }
+      ]
+    },
+    "Python": {
+      "language": "Python",
+      "results": [
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 1000,
+          "time_ms": 0.0538,
+          "mem_kb": 128,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 1000,
+          "time_ms": 0.0504,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 1000,
+          "time_ms": 0.0498,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 1000,
+          "time_ms": 0.0633,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 1000,
+          "time_ms": 42.7248,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 1000,
+          "time_ms": 0.9976,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 1000,
+          "time_ms": 1.6841,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 1000,
+          "time_ms": 0.1473,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 10000,
+          "time_ms": 1.045,
+          "mem_kb": 640,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 10000,
+          "time_ms": 1.1128,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 10000,
+          "time_ms": 1.0696,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 10000,
+          "time_ms": 1.1599,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "bubble",
+          "size": 10000,
+          "time_ms": 4944.4941,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 10000,
+          "time_ms": 13.1838,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 10000,
+          "time_ms": 21.7683,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 10000,
+          "time_ms": 1.8177,
+          "mem_kb": 0,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "add",
+          "size": 100000,
+          "time_ms": 6.8672,
+          "mem_kb": 7680,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "sub",
+          "size": 100000,
+          "time_ms": 6.9243,
+          "mem_kb": 4096,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "mul",
+          "size": 100000,
+          "time_ms": 6.4365,
+          "mem_kb": 3072,
+          "runs": 5
+        },
+        {
+          "category": "array_op",
+          "test": "div",
+          "size": 100000,
+          "time_ms": 7.166,
+          "mem_kb": 2816,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "quick",
+          "size": 100000,
+          "time_ms": 183.5789,
+          "mem_kb": 1280,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "merge",
+          "size": 100000,
+          "time_ms": 281.3052,
+          "mem_kb": 640,
+          "runs": 5
+        },
+        {
+          "category": "sort",
+          "test": "std",
+          "size": 100000,
+          "time_ms": 25.2213,
+          "mem_kb": 0,
+          "runs": 5
+        }
+      ],
+      "meta": {
+        "runs": 5,
+        "base_mem_kb": 11336
+      }
+    }
+  }
+}

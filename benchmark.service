@@ -1,0 +1,16 @@
+[Unit]
+Description=Benchmark Platform Service
+After=network.target
+
+[Service]
+Type=simple
+User=heron
+WorkingDirectory=/home/heron/projects/benchmark
+ExecStart=/usr/bin/python3 /home/heron/projects/benchmark/web/server.py
+Restart=on-failure
+RestartSec=5
+Environment=PORT=8083
+Environment=PATH=/usr/bin:/usr/local/bin:/home/heron/.cargo/bin
+
+[Install]
+WantedBy=multi-user.target
