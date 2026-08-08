@@ -5,8 +5,8 @@ After=network.target
 [Service]
 Type=simple
 User=heron
-WorkingDirectory=/home/heron/projects/benchmark
-ExecStart=/usr/bin/python3 /home/heron/projects/benchmark/web/server.py
+WorkingDirectory=/home/heron/workspace/benchmark
+ExecStart=/usr/bin/python3 /home/heron/workspace/benchmark/web/main.py
 Restart=on-failure
 RestartSec=5
 Environment=PORT=8083

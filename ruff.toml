@@ -1,0 +1,16 @@
+# Ruff configuration for benchmark project
+# https://docs.astral.sh/ruff/configuration/
+
+target-version = "py311"
+
+[lint]
+# Enable: E (pycodestyle errors), W (warnings), F (pyflakes), I (isort),
+#         UP (pyupgrade), SIM (simplify)
+select = ["E", "W", "F", "I", "UP", "SIM"]
+
+[lint.per-file-ignores]
+# CLI entry points may have shebangs
+"engine.py" = ["EXE001"]
+"web/main.py" = ["EXE001"]
+# Tests can use pytest import for fixtures
+"tests/*" = ["EXE001"]
